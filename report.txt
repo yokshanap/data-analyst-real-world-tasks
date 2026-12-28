@@ -1,0 +1,44 @@
+# TrendKart – Sales Performance Analysis
+
+**Task ID:** DA-001  
+**Analysis Period:** October 2026 vs November 2026  
+**Prepared by:** Junior Data Analyst
+
+## 1. Business Problem
+Management reported a decrease in monthly sales and requested an investigation into the reasons.
+
+## 2. Overall Findings
+
+- October sales: ₹1,13,000
+- November sales: ₹78,000
+- Total decrease: ₹35,000
+- Percentage decrease: 30.97%
+
+## 3. City-wise Analysis
+
+Hyderabad recorded the largest decrease of ₹20,000, followed by Chennai with ₹15,000. Bangalore sales remained unchanged.
+
+## 4. Category-wise Analysis
+
+Electronics sales decreased from ₹95,000 to ₹60,000, a reduction of ₹35,000.
+
+Clothing sales remained unchanged at ₹18,000.
+
+## 5. Investigation
+
+Electronics quantity sold decreased from 5 units to 3 units.
+
+Average selling price remained unchanged at ₹20,000 per unit.
+
+This indicates that the revenue decline was associated with fewer electronics units sold.
+
+## 6. Recommendations
+
+- Investigate the reasons for lower electronics sales volume.
+- Review product availability and stock levels.
+- Examine customer demand and marketing performance.
+- Monitor electronics sales in the coming month.
+
+## 7. Conclusion
+
+Overall sales decreased by 30.97% in November. Electronics contributed the entire revenue decline in this dataset. Further investigation is needed to identify the underlying business reason.

@@ -1,0 +1,13 @@
+order_id,date,city,category,quantity,sales
+1,2026-10-02,Hyderabad,Electronics,2,40000
+2,2026-10-05,Chennai,Clothing,3,6000
+3,2026-10-08,Bangalore,Electronics,1,25000
+4,2026-10-12,Hyderabad,Clothing,4,8000
+5,2026-10-18,Chennai,Electronics,2,30000
+6,2026-10-22,Bangalore,Clothing,2,4000
+7,2026-11-02,Hyderabad,Electronics,1,20000
+8,2026-11-05,Chennai,Clothing,3,6000
+9,2026-11-08,Bangalore,Electronics,1,25000
+10,2026-11-12,Hyderabad,Clothing,4,8000
+11,2026-11-18,Chennai,Electronics,1,15000
+12,2026-11-22,Bangalore,Clothing,2,4000
